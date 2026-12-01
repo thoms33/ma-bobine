@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Pellicule qui se déroule sous la bobine -->
+  <rect x="30" y="50" width="32" height="10" rx="1.5" fill="#2ec4b6"/>
+  <g fill="#1b2129">
+    <rect x="44" y="52" width="3" height="2"/>
+    <rect x="51" y="52" width="3" height="2"/>
+    <rect x="58" y="52" width="3" height="2"/>
+    <rect x="44" y="56" width="3" height="2"/>
+    <rect x="51" y="56" width="3" height="2"/>
+    <rect x="58" y="56" width="3" height="2"/>
+  </g>
+  <!-- Bobine : disque turquoise percé de 5 trous autour de l'axe -->
+  <circle cx="30" cy="30" r="27" fill="#2ec4b6"/>
+  <g fill="#1b2129">
+    <circle cx="30" cy="30" r="4.5"/>
+    <circle cx="30" cy="15" r="6.5"/>
+    <circle cx="44.3" cy="25.4" r="6.5"/>
+    <circle cx="38.8" cy="42.1" r="6.5"/>
+    <circle cx="21.2" cy="42.1" r="6.5"/>
+    <circle cx="15.7" cy="25.4" r="6.5"/>
+  </g>
+</svg>
